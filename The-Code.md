@@ -61,7 +61,6 @@ public class PropertiesXMLExample
 
 P.S.: You can do the opposite (XML to properties) like this:
 ~~~~
-package com.mkyong;
 
 import java.io.FileInputStream;
 import java.io.IOException;
