@@ -58,3 +58,30 @@ public class PropertiesXMLExample
     }
 }
 ~~~~
+
+P.S.: You can do the opposite (XML to properties) like this:
+~~~~
+package com.mkyong;
+
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.util.Properties;
+
+public class PropertiesXMLExample
+{
+    public static void main(String[] args) throws IOException
+    {
+    	Properties props = new Properties();
+
+    	InputStream is = new FileInputStream("c:/email-configuration.xml");
+    	//load the xml file into properties format
+    	props.loadFromXML(is);
+
+    	String email = props.getProperty("email.support");
+
+    	System.out.println(email);
+
+    }
+}
+~~~~
